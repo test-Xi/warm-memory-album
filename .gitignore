@@ -1,0 +1,8 @@
+photos-original/
+source/
+.tmp/
+.agents/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db

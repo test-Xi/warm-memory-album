@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>端午那天的动态片段</title>
+    <meta name="description" content="2026 年 6 月 18 日端午见面纪念的视频展示页面。">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body class="page-videos">
+    <header class="site-header">
+      <a class="nav-link" href="index.html">返回照片相册首页</a>
+    </header>
+
+    <main>
+      <section class="section video-hero reveal">
+        <div class="section__inner section__inner--narrow">
+          <p class="eyebrow">动态片段</p>
+          <h1>端午那天的动态片段</h1>
+          <p>把 2026 年 6 月 18 日的一些声音和移动的画面，也一起留在这里。</p>
+        </div>
+      </section>
+
+      <section class="section section--soft reveal" aria-labelledby="videoListTitle">
+        <div class="section__inner">
+          <div class="section__heading">
+            <p class="eyebrow">视频清单</p>
+            <h2 id="videoListTitle">会动的回忆</h2>
+          </div>
+          <div class="video-grid" id="videoList" aria-live="polite"></div>
+          <p class="empty-note" id="videoEmpty" hidden>视频还没有整理好。</p>
+        </div>
+      </section>
+    </main>
+
+    <button class="music-toggle" type="button" data-music-toggle hidden aria-pressed="false">
+      播放音乐
+    </button>
+
+    <button class="back-top" type="button" data-back-top data-floating-top aria-label="回到顶部" hidden>
+      ↑
+    </button>
+
+    <script src="media.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
